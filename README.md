@@ -1,7 +1,5 @@
 - 👋 Hi, I’m @RebeccaTobin
-- 👀 I’m interested in data science, espeically involving the health sciences, behavioural economics, or sociology
-- ✨ I have a BSc honours in physics
-- 🌱 I’m currently a master's student in Data Science and Analytics at Carleton University. I am also finalizing a paper based on my undergraduate thesis.
+- I have a BSc in Physics and an MSc in Data Science. Please see my LinkedIn for more information: https://www.linkedin.com/in/rebecca-tobin-813783159/
 - 📫 How to reach me: rebeccatobin@cmail.carleton.ca
 
 My most substantial project thus far is "DiseaseModel," which I cannot make public yet. I've made public one file from the DiseaseModel, "HealthCalc.h," to give an idea of my programming ability.
